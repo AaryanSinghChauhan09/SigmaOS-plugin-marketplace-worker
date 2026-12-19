@@ -1,6 +1,6 @@
 ---
 name: sigmaos-plugin-marketplace-worker-maintenance
-description: Maintain SigmaOS-plugin-marketplace-worker (sigmaos): Maintain SigmaOS-plugin-marketplace-worker implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-plugin-marketplace-worker (sigmaos): Maintain SigmaOS-plugin-marketplace-worker implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-plugin-marketplace-worker Maintenance & Parity Skill
