@@ -1,4 +1,4 @@
-# AGENTS.md — Component
+# AGENTS.md — SigmaOS-plugin-marketplace-worker
 
 Machine-readable rules for AI agents working in this repository.
 
