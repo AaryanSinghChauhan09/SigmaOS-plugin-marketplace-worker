@@ -3,7 +3,7 @@ name = "sigmaos-plugin-marketplace-worker"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: SigmaOS-plugin-marketplace-worker"
+description = "**This repository has been archived.**"
 [[bin]]
 name = "sigmaos-plugin-marketplace-worker"
 path = "src/main.rs"
