@@ -1,6 +1,6 @@
 # SigmaOS-plugin-marketplace-worker Component Wiki
 
-SigmaOS SigmaOS-plugin-marketplace-worker component
+**This repository has been archived.**
 
 ## Overview
 
