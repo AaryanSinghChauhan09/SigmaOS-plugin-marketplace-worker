@@ -6,7 +6,7 @@
 
 SigmaOS-plugin-marketplace-worker is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-plugin-marketplace-worker`
 
 **Depends on:** (none)
 
