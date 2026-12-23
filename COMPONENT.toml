@@ -3,6 +3,7 @@ name = "SigmaOS-plugin-marketplace-worker"
 description = "Archived: plugin marketplace component — superseded by SigmaOS-plugin-marketplace"
 id = "sigmaos-plugin-marketplace-worker"
 kind = "component"
+language = "shell"
 license = "GPL-3.0-or-later"
 
 [component.metadata]
