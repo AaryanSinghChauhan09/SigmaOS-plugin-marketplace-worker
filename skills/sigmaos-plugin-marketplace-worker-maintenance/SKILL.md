@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-plugin-marketplace-worker` code, test
 | **Language** | unknown |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Not declared in COMPONENT.toml |
-| **Provides** | None declared |
+| **Provides** | "sigmaos-plugin-marketplace-worker" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
