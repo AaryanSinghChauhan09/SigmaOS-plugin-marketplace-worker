@@ -5,7 +5,7 @@ Machine-readable rules for AI agents working in this repository.
 ## Build & Test
 
 ```sh
-# Build/test commands to be added
+true  # no build step — implementation pending
 ```
 
 ## Rules
