@@ -1,10 +1,10 @@
 # SigmaOS-plugin-marketplace-worker
 
-- **Description:** **This repository has been archived.**
+- **Description:** Archived: plugin marketplace component — superseded by SigmaOS-plugin-marketplace
 - **Kind:** component
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 1 source file(s), ~50 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `sigmaos-plugin-marketplace-worker`
 
 ## Quick start
