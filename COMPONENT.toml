@@ -15,4 +15,9 @@ provides = ["sigmaos-plugin-marketplace-worker"]
 depends_on = []
 
 [maturity]
-status = "Implemented"
+status = "Consolidated"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-plugin-marketplace"
+note = "Superseded by SigmaOS-plugin-marketplace; repo archived (reversible via unarchive)."
