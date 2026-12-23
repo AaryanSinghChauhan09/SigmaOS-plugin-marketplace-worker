@@ -1,6 +1,6 @@
 [component]
 name = "plugin-marketplace-worker"
-description = "**This repository has been archived.**"
+description = "Archived: plugin marketplace component — superseded by SigmaOS-plugin-marketplace"
 id = "sigmaos-plugin-marketplace-worker"
 kind = "component"
 license = "GPL-3.0-or-later"
